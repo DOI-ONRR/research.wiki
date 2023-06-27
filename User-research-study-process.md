@@ -8,7 +8,7 @@ Figure out who will be participating in research, and work with them on the plan
 * Decide on the right method and participants needed to meet the goals
 * Write a study plan ([examples in research wiki](https://github.com/DOI-ONRR/doi-extractives-data/blob/research/research/23_timelyturkey_oct2018_interim_interviews/Guide.md)). This document should make these things clear:
 What big questions are you trying to answer?
-** What method are you using? Is it generative research? Stakeholder interviews? Usability testing?
+  * What method are you using? Is it generative research? Stakeholder interviews? Usability testing?
 ** How many people are you hoping to talk to? This can be a range, but should help set expectations for scale. Most of our research rounds have included either 3-5 or 5-8 sessions. (Resource: [Why You Only Need to Test with 5 Users](https://www.nngroup.com/articles/why-you-only-need-to-test-with-5-users/))
 ** How will you find participants? What’s the plan for recruiting them? What connections can you use to recruit participants?
 ** When do you know you’re done with this round/sprint of research?
