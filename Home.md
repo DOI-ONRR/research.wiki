@@ -1,1 +1,1 @@
-This wiki is home to our research documentation for [Natural Resources Revenue Data](https://revenuedata.doi.gov/) and [ONRR.gov wiki](https://github.com/ONRR/onrr.gov-site/wiki).
+This wiki is home to our research documentation for [Natural Resources Revenue Data](https://revenuedata.doi.gov/) and [ONRR.gov](onrr.gov).
