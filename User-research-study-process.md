@@ -1,4 +1,3 @@
-# User research study process
 ## Plan a research study 
 Planning research often takes longer than you expect and is a crucial step for making the most of users’ time once you do sit down with them. It’s not unusual for research planning to take a week or two of dedicated time, and it often includes many conversations about goals, expectations, and logistics. Your planning will include creating a study plan and script with your research team, recruiting participants, and preparing research materials.
 ### Research team
