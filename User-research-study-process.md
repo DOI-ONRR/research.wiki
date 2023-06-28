@@ -13,3 +13,21 @@ Figure out who will be participating in research, and work with them on the plan
   * How will you find participants? What’s the plan for recruiting them? What connections can you use to recruit participants?
   * When do you know you’re done with this round/sprint of research?
   * What should this research help you do?
+### Interview script
+You can find sample scripts in each sprint folder in this Research branch. Most research scripts include these sections:
+* Introduction
+  * Remind them that this is not a test of them, and there are no wrong answers.
+o	Remind them that this is voluntary, and they can call it at any point if they no longer want to participate.
+•	Consent to participate in research
+o	Ask if the participant has read the [User Research Participant Guide](https://github.com/DOI-ONRR/nrrd/wiki/User-research-participant-guide) and ensure that the participant can access the guide. If they haven’t, give them a few minutes to read it and make sure they don’t have any questions. Then get verbal consent to participate in the study. 
+•	What questions to ask
+•	Potential follow-up questions
+•	Concluding thanks, questions, or invitations to follow up
+Resource: [Avoiding bias in the oh-so-human world of user testing](https://blog.optimalworkshop.com/avoiding-bias-in-the-oh-so-human-world-of-user-testing)
+Recruiting participants
+•	Find people using method decided in the plan
+•	Track people in the Research Participant Pool (People tab) and individual study participant index spreadsheet (only direct team can access because of PII)
+•	Send emails asking people to participate
+•	Choose an interview time for people who accept
+•	Send a meeting request for interview and debrief
+o	Include this language in your meeting request: “Thank you so much for taking the time to talk with us.  If this time doesn't work for you, feel free to propose a different time. Please read our [User Research Participant Guide](https://github.com/DOI-ONRR/nrrd/wiki/User-research-agreement) before speaking with us and we are happy to answer any questions. We will be using Teams for this meeting. If you have trouble getting in, feel free to call NAME HERE at XXX-XXX-XXXX, and she can walk you through it. Please plan to be at a computer to share your screen with us. Also, please let us know if you need any accommodations.  We look forward to talking with you!
