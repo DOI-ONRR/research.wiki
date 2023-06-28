@@ -39,6 +39,7 @@ For each session, you’ll need:
 * Notetaker
 * Location (physical or virtual)
 * Participant
+
 Resource: [My Best Advice for Conducting User Interviews](https://whitneyhess.com/blog/2010/07/07/my-best-advice-for-conducting-user-interviews/)
 
 ### Set up supporting documents
@@ -56,6 +57,7 @@ We use detailed note taking in lieu of audio/video recording (mostly for logisti
 * The notes can become the starting point for synthesis sessions that will then lead to tangible changes in the app/service
 Try to take verbatim notes as much as possible. Try simply typing down most of what a person says during each session. Avoid thinking ahead, summarizing what you think they mean, or planning what to fix/change. The idea is to capture as much as possible during this precious time with users and avoid introducing bias by selecting what to write or not write.
 It’s often impossible to get every single word; if need be, prioritize capturing more exact phrasing from the user, rather than the interviewer. Don’t fix spelling, punctuation, or grammar while taking notes — you can do this afterward.  If there are two note-takers, one of the primary researchers will synthesize the notes after the session.
+
 Resources: [Tips to capturing the best data from user interviews](https://18f.gsa.gov/2016/02/09/tips-for-capturing-the-best-data-from-user-interviews/)
 
 ### Prepare logistics to respect users’ time
@@ -73,6 +75,7 @@ Introduce everyone on the call and make clear who's taking notes or observing.
 * Leave time for the interviewee to ask questions.
 * Adapt the script as needed to make the interviewee comfortable and be respectful of their time.
 * Thank them for their time and be very clear about any follow-up promised.
+
 Resource: [User Interviews: Bias and How to Reduce It](https://www.juliemyoung.com/blog/2016/12/15/user-interviews-bias-and-how-to-reduce-it)
 ## Process what you heard
 ### Debrief after each session
@@ -91,6 +94,7 @@ After you’ve completed all sessions, it’s time to rigorously synthesize what
   * It helps to have a clear facilitator, and circle back multiple times to make sure the groupings make sense to everyone.
 * Naming themes or insights; this forces more clarity in the affinity mapping. Statements or sentences (rather than words/phrases) can help work toward useful content that will become part of a report or summary.
 * Avoid including people in synthesis who didn’t participate in any research sessions. If you do need to include team members who weren’t able to at least observe research sessions, make sure they understand that their role will be limited to listening and/or asking questions.
+
 Resources:
 * [GOV.UK Service Manual: Analyse a research session](https://www.gov.uk/service-manual/user-research/analyse-a-research-session)
 * [GOV.UK Blog: How we do research analysis in agile](https://userresearch.blog.gov.uk/2014/06/05/how-we-do-research-analysis-in-agile/)
@@ -101,8 +105,11 @@ After collaborative synthesis, a few team members can further boil down findings
 * Aim to make this document true and useful, rather than comprehensive.
 * All research team members should review this document to make sure it rings true and accurately represents the research as they understood it.
 * Put this document someplace where future team members can find it! (We usually post reports in this research branch, organized by sprint.)
+
 Update the User Type diagram
+
 Update the Research Participant Pool with new information from the study. 
+
 ## Decide what to do based on the research
 * After each round of research, the whole team — led by the PM — should identify how the research changes the next sprint’s work. This could include new bugs identified, new features to explore, or a different design focus.
 * Post study guide and findings on Github in the Research repository.
