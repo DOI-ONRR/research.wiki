@@ -72,7 +72,85 @@ Example methods:
 * Prioritize groups 
 
 ##### Determine the appetite 
+* Decide how much effort we’re willing to put into a solution 
+* Decide what to go after 
 
-Decide how much effort we’re willing to put into a solution 
+### Shape Solutions 
+Explore solutions to the problem that was identified in the previous stage. 
 
-Decide what to go after 
+#### Generate & test solutions 
+##### Sketch solutions 
+Coming up with ideas to solve the identified problem(s). We do most sketching offline to allow team members time to think and use whatever means they’re comfortable with to present their ideas. 
+
+##### Review sketches 
+Showing ideas that we come up with using whatever makes sense to communicate. 
+* Hand drawn sketches 
+* Storyboards 
+* Using competitor sites 
+* Static mockups (even ones in documents or spreadsheets) 
+* Clickable prototypes 
+
+#### Narrow down the options 
+Decide on which ideas we like and if iterating is necessary. 
+
+##### Poke holes in the selected options 
+Team members looks at the options and analyze what does and doesn’t work and open questions. 
+
+##### Review hole-poking findings 
+Discuss things uncovered in the hole poking analysis. 
+
+##### Choose the options with which to move forward 
+Based on how well the problem is solved and whether it fits into the appetite. 
+
+##### Iterate sketches 
+Conditions that let us know we need to iterate: 
+* Finding out something that’s missing from the design 
+* Finding out that pieces of different designs work but we haven’t tested them together and there is more than one way we could fit them together. 
+* If we find out that we’re not solving the problem at all or creating new problems with the mockups shown in interviews 
+
+##### Test with users 
+* Present findings and recommendations to the project team 
+* Discuss findings to gain consensus on next steps 
+* Decide whether to iterate (and what) or to start building (and what) 
+
+#### Select Final Solution 
+Balance: 
+* User needs 
+* Technical constraints 
+* Data constraints 
+* Business priorities 
+* Timeline 
+* Other constraints 
+
+### Build & Validate Products 
+Build the solution and make sure it works for users. 
+
+#### Scope for build 
+* Break down the work into an initial list of scopes 
+* Create GitHub issues for each broken down piece of work 
+* Determine scope order & prioritize 
+* Factor scopes and tasks as we go 
+* Decide what will be good enough to be considered done 
+
+#### Build solution 
+##### Flesh out design details and build using agile 
+* We factor tasks in every phase into our agile backlog, sprints, and epics. 
+* Detailed design to fill in what’s missing from concept. Go through all the details of what happens when you click on each link and making sure it works with all the nuances of the data. 
+* Build concurrently with detailed design. 
+* Review design and built feature to make sure essence of design is correctly captured. 
+
+##### Iterate as necessary 
+* Modify design as needed to meet constraints discovered during build process. 
+* Ensure the build works at all viewport sizes and modify the design, as needed. 
+
+#### Validate built product 
+##### Usability testing 
+* Test the built product with users 
+* Synthesize and analyze the findings 
+
+##### Iterate design/build as needed or feed into future problem identification 
+* Determine whether findings necessitate a change to the current product or if they are new problems we need to solve later. 
+* Determine plan for making changes. 
+
+ 
+
