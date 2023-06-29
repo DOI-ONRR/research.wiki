@@ -4,7 +4,7 @@ This guide is for participants in the Open Data, Design, and Development (ODDD) 
 
 ## Before interview
 1. You receive the email asking for your participation in the user interview. The email includes a link to this page.
-2. If you opt-in to participate, you’ll receive an Outlook invitation with your scheduled time and additional details of the study. The invitation will include a link to the [User Research Agreement](https://github.com/DOI-ONRR/nrrd/wiki/User-research-agreement).
+2. If you opt-in to participate, you’ll receive an Outlook invitation with your scheduled time and additional details of the study. The invitation will include a link to the [User Research Agreement](https://github.com/DOI-ONRR/research/wiki/User-research-agreement).
 3. Please take time to read the User Research Agreement and let your ODDD team contact know if you have any questions.
 4. If you require an accommodation, let your ODDD team contact know at least 2 days prior to the interview.
 5. The ODDD team contact will follow-up the day before the interview to confirm your participation.
