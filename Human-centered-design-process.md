@@ -10,11 +10,11 @@ There are many models for the phases of human-centered design. On ODDD, we use a
  
 ![5 phases of human-centered design, research, ideate, prototype, test](https://github.com/DOI-ONRR/research/blob/main/assets/img/Research%20wiki/HCD%20stages.png)
 
-1. Define: Make sense of and learn about the problem. Investigate what related work has been done before. Determine if the initially identified problem is really a problem or if further research is needed to specify the problem. 
-2. Research: Gain deep understanding of intended user's experience via user research. Analyze collected data and identify user needs to address with a design solution.    
-3. Ideate: Explore many possible ideas that could evolve into solutions. 
-4. Prototype: Develop some of the ideas into tangible designs or objects. 
-5. Test: Evaluate finished objects with users and collect input for improvement.  
+1. **Define**: Make sense of and learn about the problem. Investigate what related work has been done before. Determine if the initially identified problem is really a problem or if further research is needed to specify the problem. 
+2. **Research**: Gain deep understanding of intended user's experience via user research. Analyze collected data and identify user needs to address with a design solution.    
+3. **Ideate**: Explore many possible ideas that could evolve into solutions. 
+4. **Prototype**: Develop some of the ideas into tangible designs or objects. 
+5. **Test**: Evaluate finished objects with users and collect input for improvement.  
 
 ## Human-centered, iterative design process 
 
