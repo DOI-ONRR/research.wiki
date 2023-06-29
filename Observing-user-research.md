@@ -1,7 +1,7 @@
 Your job, in a nutshell, is:
 ## Listen to the interview without interruption
 You will have a chance to either ask questions directly at specific points during the interview, or send the moderator questions that they may weave in through a back channel.
-Trust the interviewer to let the participant know what information they need to know. It’s the interviewer’s job to manage the atmosphere of the interview; it’s the notetakers job to listen.
+Trust the interviewer to let the participant know what information they need to know. It’s the interviewer’s job to manage the atmosphere of the interview; it’s the notetaker's job to listen.
 ## Take notes
 Write down as much as possible. 
 
