@@ -18,7 +18,7 @@ There are many models for the phases of human-centered design. On ODDD, we use a
 
 ## Human-centered, iterative design process 
 
-We put human centered design into practice with an iterative, user-centered design process. This chart and the text below detail our process. 
+We put human-centered design into practice with an iterative, user-centered design process. This chart and the text below detail our process. 
 ![Iterative, user-centered design cycle. Details of the cycle are in the accompanying text.](https://github.com/ONRR/research/raw/master/assets/img/UCD%20Process.png)
 
 ### Understand Problems 
