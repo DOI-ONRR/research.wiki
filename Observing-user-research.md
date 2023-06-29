@@ -5,7 +5,7 @@ Trust the interviewer to let the participant know what information they need to 
 ## Take notes
 Write down as much as possible. 
 
-**If possible,** document the user’s own words and phrases. Quotes can be really helpful in conveying what we discovered to other stakeholders. 
+**If possible, document the user’s own words and phrases.** Quotes can be really helpful in conveying what we discovered to other stakeholders. 
 
 **Also take note of what they are doing and showing, not just what they are saying.**
 
