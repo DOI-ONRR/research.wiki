@@ -82,6 +82,7 @@ Resource: [User Interviews: Bias and How to Reduce It](https://www.juliemyoung.c
   * If it’s not possible to debrief immediately, do this by the end of the day, or within 24 hours.
   * During this debrief, discuss surprises, and reflect on what you heard.
   * Identify a few key takeaways in writing, or by highlighting notes. It can be helpful to note these (often quotes from the user) at the top of the notes document.
+  * Identify the user type and their placement in the user type purpose triangle and expertise matrix.
 * If you promised the user any follow-up communications, identify who will send them and when.
 ## Synthesize the round of research
 After you’ve completed all sessions, it’s time to rigorously synthesize what you heard and learned. Synthesis can involve different activities, but often includes:
