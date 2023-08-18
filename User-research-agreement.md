@@ -1,7 +1,7 @@
 # Office of Natural Resources Revenue (ONRR) user research agreement
 Thanks for taking the time to speak with us. 
 This consent notification relates to interviews conducted by the Office of Natural Resources Revenue. Please read this information carefully and ask any questions you have before agreeing to take part in our    project activities.
-You will be asked at the beginning of the interview if you understand and agree to the terms of ONRR user research agreement. If you have any questions, please contact [onrrweb@onrr.gov](mailto:onrrweb@onrr.gov)
+You will be asked at the beginning of the interview if you understand and agree to the terms of ONRR user research agreement. If you have any questions, please contact [onrrweb@onrr.gov](mailto:onrrweb@onrr.gov).
 
 ## Impact
 Things we learn during our research may be made public in reports, shared online, and used in presentations. We will not use your real name in any of our published or presented research materials. 
@@ -13,8 +13,8 @@ Participation in an ONRR user research interview is completely voluntary. You ca
 
 ## Confidentiality
 We will take necessary and appropriate precautions to protect your confidentiality. You will not be asked to disclose any private details beyond your name and where you work. Any transcriptions that are made of your conversation will not be tied to your name. Research records and raw data are stored in secure Microsoft Teams files that can only be accessed by current members of the ODDD team. 
-You may request the raw notes from your interview by contacting [onrrweb@onrr.gov](mailto:onrrweb@onrr.gov) 
-If you wish to have your anonymized statements and data removed from our analysis and reports at any time, contact [onrrweb@onrr.gov](mailto:onrrweb@onrr.gov) 
+You may request the raw notes from your interview by contacting [onrrweb@onrr.gov](mailto:onrrweb@onrr.gov).
+If you wish to have your anonymized statements and data removed from our analysis and reports at any time, contact [onrrweb@onrr.gov].(mailto:onrrweb@onrr.gov) 
 
 ## Privacy Act Statement
 ONRR's user research is conducted in the spirit of [Executive Order 13571, Section 2B](https://obamawhitehouse.archives.gov/the-press-office/2011/04/27/executive-order-13571-streamlining-service-delivery-and-improving-custom), which directs agencies to “establish mechanisms to solicit customer feedback on government services and use such feedback regularly to make service improvements.” To protect your privacy, ONRR uses information collected through user research in accordance with the [DOI Privacy Policy](https://doi.gov/privacy).
