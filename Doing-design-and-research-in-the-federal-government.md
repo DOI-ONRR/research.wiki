@@ -51,7 +51,7 @@ These cards describe many of the methods and tools available to put human-center
 
 The cards include the PRA implications for each method. The government research guidance in the lower right hand corner of the card is one of the parts that received the most attention and vetting from legal counsels. GSA and OMB attorneys reviewed these cards before we18F published them publicly. 
 
-One method card in particular is sthe most directly applicable to our work (but please review them all; they're great!) - [Stakeholder and user interviews](https://methods.18f.gov/discover/stakeholder-and-user-interviews/). No PRA implications. The PRA explicitly exempts direct observation and non-standardized conversation, 5 CFR 1320.3(h)3.
+One method card in particular is the most directly applicable to our work (but please review them all; they're great!) - [Stakeholder and user interviews](https://methods.18f.gov/discover/stakeholder-and-user-interviews/). No PRA implications. The PRA explicitly exempts direct observation and non-standardized conversation, 5 CFR 1320.3(h)3.
 
 ### Paperwork Reduction Act Definition of Information  
 
