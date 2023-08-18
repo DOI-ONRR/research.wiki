@@ -88,7 +88,7 @@ It is our responsibility to make sure that anyone participating in our research 
 
 We follow the principles in the [18F Handbook: Getting informed consent:](https://handbook.18f.gov/research-guidelines/#getting-informed-consent) respect, beneficence, justice. 
 
-The ODDD process for informed consent is outlined in our [User Research Participant Guide](https://github.com/DOI-ONRR/research/wiki/User-research-participant-guide) 
+The ODDD process for informed consent is outlined in our [User Research Participant Guide](https://github.com/DOI-ONRR/research/wiki/User-research-participant-guide).
 
 ## Handling Personally Identifiable Information (PII) 
 
