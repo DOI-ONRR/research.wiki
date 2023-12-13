@@ -1,5 +1,8 @@
 ## Plan a research study 
 Planning research often takes longer than you expect and is a crucial step for making the most of users’ time once you do sit down with them. It’s not unusual for research planning to take a week or two of dedicated time, and it often includes many conversations about goals, expectations, and logistics. Your planning will include creating a study plan and script with your research team, recruiting participants, and preparing research materials.
+
+Any Github issues associated with the planning, carrying out, or analyzing of a user research project should get the label "User research".
+
 ### Research team
 Figure out who will be participating in research, and work with them on the plan and script. If any research-team participants are new to research, make time to walk them through the plan and script so they can ask questions and understand what to expect. Set expectations for what good research note-taking is, and talk about how to work together and avoid stepping on toes during note-taking.
 ### Study plan 
