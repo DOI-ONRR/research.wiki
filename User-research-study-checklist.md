@@ -37,7 +37,7 @@
 * Create consolidated notes sheet. Go over it with other study members before interviews to make sure notetaking expectations make sense to everyone.
 * Create analysis sheet. Including hypothesis, facts, summary, grouping and trends, insights, and recommendations/opportunities tab 
 * Fill in facts sheet using consolidated notes 
-* Create any other analysis documents (miro boards, etc.) 
+* Create any other analysis documents (miro boards, figjam boards, etc.) 
 * Schedule and facilitate analysis session with study team members
 * After analysis sessions, fill in groupings and trends, insights, and recommendations/opportunities tabs 
 * Facilitate team in assigning ratings for priority, impact, difficulty 
