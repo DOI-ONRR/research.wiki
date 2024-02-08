@@ -3,7 +3,7 @@
 * Create folder for the study in teams 
 * Designate study members and decide who will do what: recruitment lead, interviews lead, analysis lead 
 * Create GitHub issues for each checklist item and assign people and tags accordingly 
-* Create an checklist for the research team to complete all tasks listed on this page
+* Create a checklist for the research team to complete all tasks listed on this page
 * Have all study members review user research wiki 
 * Assign bias-reduction activity 
 * Draft study plan with research team member input 
