@@ -1,4 +1,4 @@
-## Project Manager Tasks
+## Project manager tasks
 * Schedule and facilitate project kick-off meeting: appetite, goals, schedule project with a timeline and milestones by week and/or month, how this works into epic, quarter, and annual team goals, scope 
 * Create folder for the study in teams 
 * Designate study members and decide who will do what: recruitment lead, interviews lead, analysis lead 
@@ -12,7 +12,7 @@
 * Coordinate coverage for incoming issues or other urgent work on interview days 
 * Add research analysis/report to the research repo
 
-## Recruitment Lead Tasks
+## Recruitment lead tasks
 * Create recruitment sheet for the study 
 * Add potential participants from the User Research Pool and other ideas from all ODDD team members 
 * Send recruitment emails. Look in recent study folders for email templates; add template to current study folder
@@ -25,7 +25,7 @@
 * Update research participant pool 
 * Send post-study update to research participants with the outcome of the study/new website features 
 
-## Interviews Lead Tasks
+## Interviews lead tasks
 * Serve as primary interviewer. Can have other study members cover interviews as needed, but the interviewer will be doing most of them 
 * Set up and hold a practice interview and refine questions accordingly 
 * Create and share sign-up for notetakers and observers 
@@ -33,7 +33,7 @@
 * Create notes documents for all notetakers 
 * Lead entering notes into consolidated sheet 
 
-## Analysis Lead Tasks
+## Analysis lead tasks
 * Create consolidated notes sheet. Go over it with other study members before interviews to make sure notetaking expectations make sense to everyone.
 * Create analysis sheet. Including hypothesis, facts, summary, grouping and trends, insights, and recommendations/opportunities tab 
 * Fill in facts sheet using consolidated notes 
