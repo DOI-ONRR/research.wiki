@@ -9,7 +9,7 @@ Designate the project manager. Unless there are extenuating circumstances, the p
 Based on the project scope and timeline, the project manager will then figure out who will be participating in research, and work with them on the plan and script.  
 
 If any research-team participants are new to research, make time to walk them through the plan and script so they can ask questions and understand what to expect. Set expectations for what good research notetaking is and talk about how to work together and avoid stepping on toes during notetaking. The notetaking section of this page provides more details on this. 
-### Bias Reduction Activities 
+### Bias reduction activities 
 Project manager will select the bias reduction activity and make sure all team members involved in any aspect of the research participate.  
 ### Study plan 
 * Decide on the goals of the study
