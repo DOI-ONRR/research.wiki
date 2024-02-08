@@ -1,7 +1,7 @@
 ## Plan a research study 
 Planning research often takes longer than you expect and is a crucial step for making the most of users’ time once you do sit down with them. It’s not unusual for research planning to take a week or two of dedicated time, and it often includes many conversations about goals, expectations, and logistics. Your planning will include creating a study plan and script with your research team, recruiting participants, and preparing research materials. 
 
-Any Github issues associated with the planning, carrying out, or analyzing of a user research project should get the label "User research".
+Any GitHub issues associated with the planning, carrying out, or analyzing of a user research project should get the label "User research".
 
 ### Research team
 Designate the project manager. Unless there are extenuating circumstances, the project manager will be one of the UX designers. 
@@ -133,7 +133,7 @@ After collaborative synthesis, a few team members can further boil down findings
 
 ## Decide what to do based on the research
 * After each round of research, the whole team — led by the product manager — should identify how the research changes the next sprint’s work. This could include new bugs identified, new features to explore, or a different design focus. Depending on the study, the entire team might also be involved in prioritizing the recommendations, or that might be done by the study team and presented to the rest of ODDD for input. 
-* Post study guide and findings on Github in the Research repository.
+* Post study guide and findings on GitHub in the Research repository.
 * Hold a Retro to reflect on how the study went and how we can best apply lessons learned. Save notes from the retro in the study folder so they can be reviewed prior to planning the next study. 
 
  
