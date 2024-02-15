@@ -6,7 +6,7 @@ Human-centered design relies on four basic principles and provides the high-leve
 3. **Everything is a system.** The sites we manage are just one part of the user journey at ONRR. Which is just one part of the user experience with the government. Which is just one part of interconnected socio-political-economic systems. 
 4. **Make small and incremental improvements.** Working in Agile, use rapid iterations of testing, prototyping, and implementation. 
 
-There are many models for the phases of human-centered design. On ODDD, we use a five-phase model: 
+There are many models for the phases of human-centered design. On ODDD, we use a six-phase model: 
  
 ![5 phases of human-centered design, research, ideate, prototype, test](https://github.com/DOI-ONRR/research/blob/main/assets/img/Research%20wiki/HCD%20stages.png)
 
@@ -14,7 +14,8 @@ There are many models for the phases of human-centered design. On ODDD, we use a
 2. **Research**: Gain deep understanding of intended user's experience via user research. Analyze collected data and identify user needs to address with a design solution.    
 3. **Ideate**: Explore many possible ideas that could evolve into solutions. 
 4. **Prototype**: Develop some of the ideas into tangible designs or objects. 
-5. **Test**: Evaluate finished objects with users and collect input for improvement.  
+5. **Test**: Evaluate finished objects with users and collect input for improvement. Based on the findings, return to any of the earlier phases as needed  to revise designs and products.
+6. **Implement**: Once designs and products meet user wants and needs, implement the solution and push live. Implement the best possible product at that time, knowing improvements will continue to be made.
 
 ## Human-centered, iterative design process 
 
