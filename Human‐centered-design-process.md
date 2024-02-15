@@ -15,7 +15,7 @@ There are many models for the phases of human-centered design. ODDD uses a six-p
 3. **Ideate**: Explore many possible ideas that could evolve into solutions. 
 4. **Prototype**: Develop some of the ideas into tangible designs or objects. 
 5. **Test**: Evaluate finished objects with users and collect input for improvement. Based on the findings, return to any of the earlier phases as needed  to revise designs and products.
-6. **Implement**: Once designs and products meet user wants and needs, implement the solution and push live. Implement the best possible product at that time, knowing improvements will continue to be made.
+6. **Implement**: Once designs and products meet user wants and needs, implement the solution and push live. Implement the best possible (not perfect) product at that time, knowing improvements will continue to be made.
 
 ## Human-centered, iterative design process 
 
