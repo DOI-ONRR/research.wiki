@@ -66,12 +66,6 @@ This essentially says that non-standardized conversations (e.g. any sort of 1:1 
 The language in [this OIRA memo](https://directives.sc.egov.usda.gov/OpenNonWebContent.aspx?content=39797.wba) is another example of a favorable interpretation of 5 CFR 1320.3(h)3. In the last page of the memo: 
 
 Thus, when the sponsoring agency merely observes a user interacting with a digital services tool or product and at most engages in nonstandardized oral communications with the user, the facts or opinions the sponsoring agency obtains are not subject to the PRA.
-
-### Privacy Guidance 
-
-[M-17-06](https://www.whitehouse.gov/sites/whitehouse.gov/files/omb/memoranda/2017/m-17-06.pdf): “Policies for Federal Agency Public Websites and Digital Services” 
-
-This was an update to the policies surrounding public websites and digital services for federal agencies that was issued in Nov 2016, which is worth a read in general. 
  
 ### Social Media, Web-Based Interactive Technologies, and the Paperwork Reduction Act 
 
