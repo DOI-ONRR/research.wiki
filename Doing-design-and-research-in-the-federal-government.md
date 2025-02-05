@@ -4,7 +4,6 @@ The biggest difference about being a design or research practitioner in the fede
 
 The federal government is legally required to make sure all digital products comply with [Section 508](https://www.section508.gov/) of the Rehabilitation Act, which means everything we create (or buy) needs to be accessible to all users, including employees, regardless of their abilities or disabilities. Here are a few of the many available resources around accessibility practices: 
 
-* [18F’s Accessibility Guide](https://accessibility.18f.gov/) 
 * [Udacity Web Accessibility Training](https://www.udacity.com/course/web-accessibility--ud891) (free!) 
 * [A11yWeekly newsletter](http://a11yweekly.com/) 
 * [Section 508 IT Community Listserv](https://www.section508.gov/manage/join-the-508-community/) 
@@ -43,15 +42,13 @@ Other important restrictions we need to adhere to:
 
 To avoid needing clearance, keep each study to 9 or fewer participants, and do not repeat that study or ask the same questions in more than one study more within a 12-month period. 
 
-### 18F Method Cards 
+### Method Cards 
 
-[18F Method Cards](https://methods.18f.gov/) 
+These cards describe many of the methods and tools available to put human-centered design into practice. The cards ensure our shared values are well documented, and they serve to help instruct future hires on how we work. Also, they are open to any and all organizations – including all federal agencies - to help employ human-centered design on their own projects.  
 
-These cards describe many of the methods and tools available to put human-centered design into practice. Created by 18F, the cards ensure our shared values are well documented, and they serve to help instruct future hires on how we work. Also, they are open to any and all organizations – including all federal agencies - to help employ human-centered design on their own projects.  
+The cards include the PRA implications for each method. The government research guidance in the lower right hand corner of the card is one of the parts that received the most attention and vetting from legal counsels. GSA and OMB attorneys reviewed these cards before we published them publicly. 
 
-The cards include the PRA implications for each method. The government research guidance in the lower right hand corner of the card is one of the parts that received the most attention and vetting from legal counsels. GSA and OMB attorneys reviewed these cards before we18F published them publicly. 
-
-One method card in particular is the most directly applicable to our work (but please review them all; they're great!) - [Stakeholder and user interviews](https://methods.18f.gov/discover/stakeholder-and-user-interviews/). No PRA implications. The PRA explicitly exempts direct observation and non-standardized conversation, 5 CFR 1320.3(h)3.
+One method card in particular is the most directly applicable to our work (but please review them all; they're great!). No PRA implications. The PRA explicitly exempts direct observation and non-standardized conversation, 5 CFR 1320.3(h)3.
 
 ### Paperwork Reduction Act Definition of Information  
 
@@ -86,16 +83,10 @@ In short, you are free to use a recruiting screener to recruit participants dire
 
 It is our responsibility to make sure that anyone participating in our research is doing so of their own free will, and that they have enough information to make that decision responsibly. 
 
-We follow the principles in the [18F Handbook: Getting informed consent:](https://handbook.18f.gov/research-guidelines/#getting-informed-consent) respect, beneficence, justice. 
-
 The ODDD process for informed consent is outlined in our [User Research Participant Guide](https://github.com/DOI-ONRR/research/wiki/User-research-participant-guide).
 
 ## Handling Personally Identifiable Information (PII) 
 
-One of our expectations as UX experts in the government is to foster trust between our agencies and the public. We are obligated to respect and protect privacy. Here are some guides and tools to help you manage PII responsibly in your design work: 
-
-* [18F Handbook: Managing Personally Identifiable Information (PII)](https://handbook.tts.gsa.gov/18f/how-18f-works/research-guidelines/#managing-personally-identifiable-information-pii-2) 
-* [What people think about before deciding to share personal information with the government](https://18f.gsa.gov/2016/03/10/what-people-think-about-before-sharing-personal-information/), an 18F research initiative 
-* [18F Method Cards: Privacy](https://methods.18f.gov/fundamentals/privacy/) 
+One of our expectations as UX experts in the government is to foster trust between our agencies and the public. We are obligated to respect and protect privacy. 
 
 At ONRR we don’t record our research sessions, and we avoid collecting PII from our participants. Take the extra care to deidentify any collected information before storing it in Teams or sharing in a report. Each agency has different record retention policies so check with the appropriate person at ONRR or DOI on how to store or destroy interview notes.
