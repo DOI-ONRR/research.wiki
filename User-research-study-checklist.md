@@ -5,7 +5,6 @@
 * Create GitHub issues for each checklist item and assign people and tags accordingly 
 * Create a checklist for the research team to complete all tasks listed on this page
 * Have all study members review user research wiki 
-* Assign bias-reduction activity 
 * Draft study plan with research team member input 
 * Check that each step in the 3 major processes is getting done  
 * Keep study on track with timeline 
